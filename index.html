@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Julia Rocha Nogueira | Portfólio</title>
+        <meta name="description" content="Portfólio de Julia Rocha Nogueira, estudante de Game Design e Desenvolvimento de Software Multiplataforma.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Sora:wght@500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="blobs" aria-hidden="true">
+            <span class="blob b1"></span>
+            <span class="blob b2"></span>
+            <span class="blob b3"></span>
+        </div>
+        <header class="nav">
+            <a href="#home" class="logo">Julia Rocha</a>
+            <nav id="menu" aria-label="Principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#skills">Skills</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme" class="icon-btn" aria-label="Alternar tema">◐</button>
+                <button id="burger" class="icon-btn burger" aria-label="Abrir menu">☰</button>
+            </div>
+        </header>
+        <main>
+            <!-- HERO -->
+            <section id="home" class="hero">
+                <p class="hello">Olá, eu sou</p>
+                <h1>Julia Rocha Nogueira</h1>
+                <p class="role">
+                    Eu sou
+                    <span id="typed" class="typed"></span>
+                    <span class="caret"></span>
+                </p>
+                <p class="lead">Estudante de Game Design e Desenvolvimento de Software Multiplataforma. Uno código e criatividade para criar interfaces, personagens e jogos, e busco minha primeira oportunidade na área de tecnologia.</p>
+                <div class="cta">
+                    <a href="#projetos" class="btn primary">Ver projetos</a>
+                    <a href="curriculo.pdf" class="btn ghost" download>Baixar currículo</a>
+                </div>
+            </section>
+            <!-- SOBRE -->
+            <section id="sobre" class="section">
+                <h2>Sobre mim</h2>
+                <div class="about">
+                    <div class="photo">
+                        <img src="images/foto.png" alt="Ilustração de Julia Rocha Nogueira">
+                    </div>
+                    <div class="about-text">
+                        <p>Tenho 19 anos e sempre fui apaixonada por tecnologia e criatividade. Esse interesse me levou a concluir o Ensino Médio Técnico em Desenvolvimento de Sistemas na ETEC, onde dei meus primeiros passos na programação.</p>
+                        <p>Hoje curso Game Design na FMU e Desenvolvimento de Software Multiplataforma na FATEC. Me interesso por desenvolvimento de jogos, front-end e criação de personagens, e gosto de trabalhar em equipe e de aprender novas ferramentas e tecnologias.</p>
+                        <p>Fora das telas, faço cursos extras, vou ao cinema, mestro sessões de RPG de mesa e passo tempo com meu cachorro. Sou dedicada, curiosa e criativa, e estou sempre em busca de aprender e crescer.</p>
+                        <ul class="facts">
+                            <li>
+                                <strong>FATEC</strong>
+                                <span>Tecnólogo em Desenvolvimento de Software Multiplataforma</span>
+                                <span class="period">
+                                    2025 a 2027
+                                    <em>Cursando o 4º semestre de 6</em>
+                                </span>
+                            </li>
+                            <li>
+                                <strong>FMU</strong>
+                                <span>Bacharelado em Game Design</span>
+                                <span class="period">
+                                    2025 a 2028
+                                    <em>Cursando o 4º semestre de 8</em>
+                                </span>
+                            </li>
+                            <li>
+                                <strong>ETEC</strong>
+                                <span>Ensino Médio Técnico em Desenvolvimento de Sistemas</span>
+                                <span class="period">
+                                    2022 a 2024
+                                    <em>Concluído</em>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <!-- PROJETOS -->
+            <section id="projetos" class="section">
+                <h2>Projetos</h2>
+                <div class="filters" role="group" aria-label="Filtrar projetos">
+                    <button class="chip active" data-filter="all">Todos</button>
+                    <button class="chip" data-filter="dev">Desenvolvimento</button>
+                    <button class="chip" data-filter="games">Games</button>
+                </div>
+                <div class="grid" id="grid">
+                    <article class="card" data-cat="games">
+                        <div class="thumb">
+                            <img src="images/chronicles_of_crime.png" alt="Capa do jogo Chronicles of Crime">
+                        </div>
+                        <h3>Chronicles of Crime</h3>
+                        <p>
+                            Jogo ambientado no início do século XX. Alex Holness sonha em ser uma grande detetive, mas enfrenta o preconceito do mercado.
+                           Tudo muda quando uma carta anônima avisa sobre um assassinato num navio de cruzeiro.
+                        </p>
+                        <div class="tags">
+                            <span>GameMaker</span>
+                            <span>GameMakerLanguage</span>
+                            <span>Aseprite</span>
+                            <span>Figma</span>
+                            <span>Trello</span>
+                        </div>
+                        <div class="links">
+                            <a href="Chronicles Of Crime.rar">Baixar</a>
+                        </div>
+                    </article>
+                    <article class="card" data-cat="dev">
+                        <div class="thumb">
+                            <img src="images/matmundi.png" alt="Tela inicial do site MatMundi">
+                        </div>
+                        <h3>MatMundi</h3>
+                        <p>
+                            Site gamificado para alunos do 1º ao 5º ano que torna o aprendizado de matemática divertido e interativo.
+                           Oferece atividades complementares e exercícios de reforço que estimulam o raciocínio lógico.
+                        </p>
+                        <div class="tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>Design/Figma</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/JuliaPrin3298/MatMundi/">Código</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="dev">
+                        <div class="thumb">
+                            <img src="images/pipline_notas.png" alt="Diagrama do pipeline ETL">
+                        </div>
+                        <h3>Pipeline ETL para Notas de Estudantes</h3>
+                        <p>Projeto em Python que aplica na prática os conceitos de ETL (Extração, Transformação e Carga). Extrai dados de arquivos Excel, com 
+                          foco na arquitetura de fluxo de dados e em um processamento robusto.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Excel</span>
+                            <span>ETL</span>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/JuliaPrin3298/Pipline-Leitura-de-Notas">Código</a>
+                        </div>
+                    </article>
+
+
+                </div>
+            </section>
+            <!-- SKILLS -->
+            <section id="skills" class="section">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <div>
+                        <h3>Desenvolvimento</h3>
+                        <div class="tags big">
+                            <span>[Skill]</span>
+                            <span>[Skill]</span>
+                            <span>[Skill]</span>
+                            <span>[Skill]</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Design de jogos</h3>
+                        <div class="tags big">
+                            <span>[Skill]</span>
+                            <span>[Skill]</span>
+                            <span>[Skill]</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Soft skills</h3>
+                        <div class="tags big">
+                            <span>Trabalho em equipe</span>
+                            <span>Criatividade</span>
+                            <span>Curiosidade</span>
+                            <span>Aprendizado contínuo</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- CONTATO -->
+            <section id="contato" class="section contact">
+                <h2>Vamos conversar?</h2>
+                <p>Procurando alguém dedicada, curiosa e criativa para o seu time? Me chame para conversar.</p>
+                <div class="cta mail-cta">
+                    <a id="mail" class="btn primary" href="#contato">E-mail</a>
+                    <a
+                        id="gmail"
+                        class="btn ghost"
+                        href="#contato"
+                        target="_blank"
+                        rel="noopener"
+                    >Abrir no Gmail</a>
+                    <button id="copy" class="btn ghost" type="button">Copiar e-mail</button>
+                </div>
+                <div class="socials">
+                    <a href="https://github.com/JuliaPrin3298" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/julia-rocha-nogueira-2a2397356/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            ©
+            <span id="year"></span>
+            Julia Rocha Nogueira
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
