@@ -2,7 +2,7 @@
 const EMAIL = "julia.nogueira3298@gmail.com";
 
 const roles = [
-    "desenvolvedora front-end",
+    "desenvolvedora full stack",
     "game designer",
     "criadora de personagens"
 ];
