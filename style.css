@@ -1,26 +1,28 @@
 /* ===== CORES: edite aqui para mudar o visual do site todo ===== */
 :root {
-    --bg: #0f1020;
-    --text: #f2f1fb;
-    --muted: #a7a6c2;
-    --surface: rgba(255, 255, 255, .06);
-    --border: rgba(255, 255, 255, .12);
-    --accent: #9b8cff;
+    --bg: #0d0e1f;
+    --text: #ffffff;
+    --muted: #d3d2ea;
+    --surface: #1a1b33;
+    --surface-2: #23244a;
+    --border: #3b3d6b;
+    --accent: #a99cff;
     --accent-2: #ff8fc2;
     --accent-3: #5eead4;
-    --on-accent: #12112a;
-    --blob-opacity: .55;
+    --on-accent: #0d0e1f;
+    --blob-opacity: .38;
 }
 
 [data-theme="light"] {
-    --bg: #f6f5ff;
-    --text: #17162b;
-    --muted: #5d5c78;
-    --surface: rgba(255, 255, 255, .7);
-    --border: rgba(23, 22, 43, .1);
-    --accent: #6d5bf0;
+    --bg: #f4f3ff;
+    --text: #0e0d22;
+    --muted: #3a3956;
+    --surface: #ffffff;
+    --surface-2: #ebe9ff;
+    --border: #c4c1e6;
+    --accent: #5a45e0;
     --on-accent: #ffffff;
-    --blob-opacity: .45;
+    --blob-opacity: .32;
 }
 
 * {
@@ -129,8 +131,7 @@ a {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 999px;
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
     z-index: 10;
 }
 
@@ -155,7 +156,7 @@ a {
 #menu a:hover,
 #menu a.active {
     color: var(--text);
-    background: var(--surface);
+    background: var(--surface-2);
 }
 
 .nav-actions {
@@ -238,7 +239,7 @@ main {
 }
 
 .hello {
-    color: var(--muted);
+    color: var(--text);
     font-size: 1.1rem;
     margin-bottom: 8px;
 }
@@ -276,7 +277,7 @@ main {
 
 .lead {
     max-width: 54ch;
-    color: var(--muted);
+    color: var(--text);
     font-size: 1.1rem;
 }
 
@@ -312,7 +313,7 @@ main {
 
 .btn.ghost {
     background: var(--surface);
-    backdrop-filter: blur(10px);
+    color: var(--text);
 }
 
 /* ===== SOBRE ===== */
@@ -326,11 +327,11 @@ main {
 .photo {
     aspect-ratio: 4 / 5;
     border-radius: 40% 60% 50% 50% / 50% 40% 60% 50%;
-    background: var(--surface);
+    background: var(--surface-2);
     border: 1px dashed var(--border);
     display: grid;
     place-items: center;
-    color: var(--muted);
+    color: var(--text);
     overflow: hidden;
     animation: morph 12s ease-in-out infinite;
 }
@@ -342,7 +343,7 @@ main {
 }
 
 .about-text p {
-    color: var(--muted);
+    color: var(--text);
     margin-bottom: 14px;
     max-width: 62ch;
 }
@@ -382,7 +383,7 @@ main {
     font-size: .8rem;
     padding: 2px 11px;
     border-radius: 999px;
-    background: var(--surface);
+    background: var(--surface-2);
     border: 1px solid var(--accent);
     color: var(--text);
 }
@@ -399,8 +400,8 @@ main {
     padding: 8px 18px;
     border-radius: 999px;
     border: 1px solid var(--border);
-    background: transparent;
-    color: var(--muted);
+    background: var(--surface);
+    color: var(--text);
     font: inherit;
     cursor: pointer;
     transition: all .25s;
@@ -427,8 +428,7 @@ main {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 22px;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .14);
     transition: transform .3s, border-color .3s;
     animation: pop .45s ease both;
 }
@@ -457,7 +457,7 @@ main {
     place-items: center;
     color: var(--muted);
     font-size: .9rem;
-    background: linear-gradient(135deg, var(--surface), transparent);
+    background: var(--surface-2);
     border: 1px dashed var(--border);
     overflow: hidden;
 }
@@ -475,7 +475,7 @@ main {
 
 .card p {
     color: var(--muted);
-    font-size: .95rem;
+    font-size: .98rem;
 }
 
 .tags {
@@ -489,7 +489,8 @@ main {
     padding: 3px 11px;
     border-radius: 999px;
     font-size: .8rem;
-    background: var(--surface);
+    background: var(--surface-2);
+    color: var(--text);
     border: 1px solid var(--border);
 }
 
@@ -501,12 +502,27 @@ main {
 
 .links a {
     color: var(--accent);
-    border-bottom: 1px solid transparent;
+    font-weight: 500;
+    border-bottom: 1px solid currentColor;
     transition: border-color .2s;
 }
 
 .links a:hover {
     border-color: currentColor;
+}
+
+.more {
+    text-align: center;
+    margin-top: 36px;
+}
+
+.more .btn {
+    border-color: var(--accent);
+}
+
+.more .btn:hover {
+    background: var(--accent);
+    color: var(--on-accent);
 }
 
 /* ===== SKILLS ===== */
@@ -540,7 +556,7 @@ main {
 }
 
 .contact p {
-    color: var(--muted);
+    color: var(--text);
     margin: -14px auto 26px;
     max-width: 46ch;
 }
@@ -560,7 +576,7 @@ button.btn {
     justify-content: center;
     gap: 22px;
     margin-top: 28px;
-    color: var(--muted);
+    color: var(--text);
 }
 
 .socials a:hover {
@@ -570,7 +586,7 @@ button.btn {
 footer {
     text-align: center;
     padding: 24px;
-    color: var(--muted);
+    color: var(--text);
     font-size: .85rem;
 }
 
